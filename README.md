@@ -1,16 +1,36 @@
-# notes_app
+# Notes App
 
-A new Flutter project.
+A Flutter mobile application focused on creating and editing notes through a clean, focused user experience.
 
-## Getting Started
+## Why this project matters
 
-This project is a starting point for a Flutter application.
+This project demonstrates mobile UI composition in Flutter, reusable view structure, custom app-bar work, note item presentation, and edit interactions. It is a focused example of building a small mobile product workflow from the UI layer upward.
 
-A few resources to get you started if this is your first Flutter project:
+## Highlights
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+- Flutter and Dart application structure
+- Custom app-bar experience
+- Note item and edit views
+- Floating action button workflow
+- Android and iOS project targets
+- Widget-test foundation
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Technology
+
+- Flutter
+- Dart
+- Material UI
+- Flutter test tooling
+
+## Run locally
+
+```bash
+flutter pub get
+flutter run
+```
+
+Run the test suite with:
+
+```bash
+flutter test
+```
